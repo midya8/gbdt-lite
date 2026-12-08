@@ -1,0 +1,12 @@
+[project]
+name = "gbdt-lite"
+version = "0.1.0"
+description = "Gradient boosting from scratch: CART trees with Newton leaves in NumPy"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy"]
+license = { text = "MIT" }
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
